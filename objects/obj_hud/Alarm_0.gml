@@ -1,0 +1,1 @@
+global.upg_ani = false;

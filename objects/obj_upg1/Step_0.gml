@@ -1,0 +1,1 @@
+scr_upg_effect(global.item1);

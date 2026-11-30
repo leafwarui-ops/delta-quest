@@ -1,0 +1,1 @@
+scr_upgrade(global.item1);
